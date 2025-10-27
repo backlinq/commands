@@ -1,0 +1,10 @@
+template
+
+curl -sSL https://gist.githubusercontent.com/yourusername/raw/vnc-lxde-pi.sh | bash
+
+
+
+
+vnx + lxde on ubuntu server
+
+curl -sSL https://raw.githubusercontent.com/backlinq/commands/refs/heads/main/vnc-lxde-pi.sh | bash
