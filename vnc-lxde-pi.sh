@@ -1,6 +1,6 @@
 USERNAME=$(whoami); \
 sudo apt update && sudo apt upgrade -y && \
-sudo apt install -y --no-install-recommends lxde-core lxsession x11-xserver-utils xorg dbus-x11 fonts-dejavu-core tigervnc-standalone-server tigervnc-common && \
+sudo apt install -y --no-install-recommends lxde-core lxsession x11-xserver-utils xorg dbus-x11 fonts-dejavu-core tigervnc-standalone-server tigervnc-common tigervnc-tools && \
 mkdir -p ~/.vnc && \
 cat > ~/.vnc/xstartup <<'EOF'
 #!/bin/sh
